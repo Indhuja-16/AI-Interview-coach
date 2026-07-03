@@ -1,0 +1,27 @@
+# Core
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# LLM & Agents
+groq
+langchain
+langchain-community
+langchain-groq
+
+# Vector DB & Embeddings
+chromadb
+sentence-transformers
+
+# Document Parsing
+pymupdf
+python-docx
+
+# Utilities
+python-dotenv
+httpx
